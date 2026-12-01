@@ -157,7 +157,6 @@ jobs:
       # Add an entry only when `pnpm why <pkg> --prod` prints nothing, and record
       # its reach and when to remove it on a FaultMaven/faultmaven issue, not in
       # this comment. Entries and their tracking issues:
-      #   GHSA-g3hv-75wg-m249  minimatch, FaultMaven/faultmaven#2443
       #   GHSA-vfj7-8cjw-p6xm  braces, FaultMaven/faultmaven#2160
       - name: Run pnpm audit
         id: audit
