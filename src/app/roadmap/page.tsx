@@ -183,7 +183,7 @@ export default function RoadmapPage() {
                 Standalone (self-hosted)
               </h3>
               <p className="text-lg text-slate-600 dark:text-slate-400 mb-4">
-                The core troubleshooting engine is fair source (FSL-1.1-ALv2) — every line public, converting to Apache 2.0 two years after each release. Audit it, fork it, run it anywhere. Self-hosted deployments will always be free — and because FaultMaven Cloud runs this same engine, no one who chooses Cloud is locked in.
+                The core troubleshooting engine is fair source (FSL-1.1-ALv2) — every line public, converting to Apache 2.0 two years after each release. Audit it, fork it, run it anywhere. Self-hosted deployments will always be free, and FaultMaven Cloud runs this same engine for you.
               </p>
               <Button asChild href={SELF_HOST_PATH} variant="secondary">
                 Self-host it →

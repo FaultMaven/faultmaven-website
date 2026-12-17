@@ -8,7 +8,7 @@ export default function OpenSourceTrustSection({ tone = 'white' }: { tone?: Sect
     <Section tone={tone}>
       <SectionHeader
         title="Source-available. Auditable. Yours to run."
-        lead="We don't ask for trust—we show you the code. FaultMaven Cloud runs this same engine, so whichever way you run it, you are never locked in."
+        lead="We don't ask for trust—we show you the code. It is the same engine FaultMaven Cloud runs."
       />
 
       <div className="grid gap-8 md:grid-cols-3">
@@ -18,7 +18,7 @@ export default function OpenSourceTrustSection({ tone = 'white' }: { tone?: Sect
           </IconTile>
           <CardTitle className="mb-3">Every line is public</CardTitle>
           <p className="mb-4 flex-grow text-slate-600 dark:text-slate-400">
-            Every line of the core troubleshooting engine is public on GitHub — fair source, not a black box. No proprietary lock-in. Fork it, audit it, extend it.
+            Every line of the core troubleshooting engine is public on GitHub — fair source, not a black box. Fork it, audit it, extend it.
           </p>
           <div className="flex items-center gap-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}

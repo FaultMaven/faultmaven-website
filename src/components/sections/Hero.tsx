@@ -19,7 +19,7 @@ export default function Hero() {
 
             <div className="text-lg md:text-xl mb-6 max-w-2xl text-slate-600 dark:text-slate-400 space-y-4">
               <p className="font-semibold text-slate-900 dark:text-slate-200">
-                Same engine either way. Fair source, so you are never locked in.
+                Same fair-source engine either way.
               </p>
               <p>
                 FaultMaven works a problem the way a
