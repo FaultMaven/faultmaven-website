@@ -173,6 +173,16 @@ export default function AboutPage() {
           </div>
       </Section>
 
+      {/* Company */}
+      <Section width="narrow">
+          <h2 className={`${sectionTitleClass} mb-8`}>
+            Company
+          </h2>
+          <p className="text-lg text-slate-700 dark:text-slate-300">
+            FaultMaven is a member of the NVIDIA Inception program, Claude for Startups by Anthropic, and Microsoft for Startups.
+          </p>
+      </Section>
+
       {/* CTA Section */}
       <Section width="narrow">
           <div className="rounded-xl border border-blue-200 bg-blue-50 p-8 md:p-10 dark:border-blue-900 dark:bg-blue-950/40">
