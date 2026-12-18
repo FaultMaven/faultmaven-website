@@ -12,7 +12,7 @@ export default function FinalCTASection({ tone = 'muted' }: { tone?: SectionTone
     <Section tone={tone}>
       <SectionHeader
         title="Two ways to run FaultMaven"
-        lead="One engine, two ways to run it. Because it is fair source and self-hostable, whichever you choose, you are never locked in."
+        lead="The same fair-source engine either way: run it on your own hardware, or let FaultMaven Cloud run it for you."
       />
 
       <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">

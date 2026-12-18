@@ -9,7 +9,7 @@ import { pageMetadata } from '@/lib/metadata';
 export const metadata = pageMetadata({
   title: 'Run it yourself, or let us run it for you',
   description:
-    'The same engine either way. FaultMaven Cloud runs it for you with nothing to operate — free during beta, with a daily limit on investigation turns. Self-hosting is free forever. Because the engine is fair source, you are never locked in to either.',
+    'The same engine either way. FaultMaven Cloud runs it for you with nothing to operate — free during beta, with a daily limit on investigation turns. Self-hosting is free forever.',
   path: '/pricing',
 });
 
@@ -51,7 +51,7 @@ export default function PricingPage() {
         title="Run it yourself, or let us run it for you"
         lead={
           <p>
-            The same engine either way. FaultMaven Cloud runs it for you with nothing to operate — free during beta, with a daily limit on investigation turns. Self-hosting is free forever. Because the engine is fair source, you are never locked in to either.
+            The same engine either way. FaultMaven Cloud runs it for you with nothing to operate — free during beta, with a daily limit on investigation turns. Self-hosting is free forever.
           </p>
         }
       />
@@ -227,12 +227,6 @@ export default function PricingPage() {
             </p>
             <p>
               FaultMaven Cloud is free while it is in beta, with a daily limit on investigation turns. Sign up with your email — there is no waiting list and no invite code. Pricing will be announced before general availability.
-            </p>
-          </Faq>
-
-          <Faq question="Am I locked in to Cloud?">
-            <p>
-              No. Cloud runs the same fair-source engine you can run yourself, so if FaultMaven Cloud ever stops suiting you, you can self-host it for free. Be aware that moving is manual today: there is no automated migration, so you would re-upload your knowledge base documents, and past cases stay where they are (a case can be exported to Markdown from the dashboard). If an export path matters to you, tell us — it is the kind of thing beta feedback decides.
             </p>
           </Faq>
         </div>

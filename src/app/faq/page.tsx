@@ -242,10 +242,10 @@ cd faultmaven
               {/* Q13 */}
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 dark:text-slate-50 mb-3">
-                  What is FaultMaven Cloud, and am I locked in?
+                  What is FaultMaven Cloud?
                 </h3>
                 <p className="text-slate-700 dark:text-slate-300">
-                  FaultMaven Cloud is FaultMaven run for you: the same engine as the self-hosted version, with nothing to install or operate, plus team knowledge sharing (the team scope needs multi-tenancy, so it is Cloud-only). It is in beta — free, with a daily limit on investigation turns — and pricing will be announced before general availability. You are not locked in: the engine is fair source, so you can run it yourself for free at any time. Moving is manual today — there is no automated migration, so you would re-upload knowledge base documents, and a case can be exported to Markdown from the dashboard.
+                  FaultMaven Cloud is FaultMaven run for you: the same engine as the self-hosted version, with nothing to install or operate, plus team knowledge sharing (the team scope needs multi-tenancy, so it is Cloud-only). It is in beta — free, with a daily limit on investigation turns — and pricing will be announced before general availability. If you would rather run it on your own hardware, the self-hosted version is free.
                 </p>
               </div>
             </div>
