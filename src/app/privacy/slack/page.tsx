@@ -368,10 +368,11 @@ export default function SlackPrivacyPolicyPage() {
           <p>
             <strong>Deleting it.</strong> You can delete your investigation
             data, or ask us to delete it, at any time. We remove it from our
-            production systems and from the search indexes built over it.
-            Deleted content can remain in our backups for up to 30 days, until
-            those backups expire. If we have to restore from a backup, recently
-            deleted data may reappear, and you can ask us to delete it again.
+            production systems and from the search indexes built over it. Our
+            scheduled backups are kept for up to 30 days, and deleted content
+            can remain in a backup until that backup expires. If we have to
+            restore from a backup, recently deleted data may reappear, and you
+            can ask us to delete it again.
           </p>
           <p>
             The Slack app itself stores much less: the installation record
