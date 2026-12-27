@@ -107,7 +107,7 @@ export default function SlackPrivacyPolicyPage() {
           <p className="text-sm text-slate-500 dark:text-slate-400">
             <em>Effective Date: June 2, 2025</em>
             <br />
-            <em>Last Updated: November 19, 2026</em>
+            <em>Last Updated: December 27, 2026</em>
             <br />
             <em>Applies to: the FaultMaven app for Slack</em>
           </p>
@@ -369,10 +369,10 @@ export default function SlackPrivacyPolicyPage() {
             <strong>Deleting it.</strong> You can delete your investigation
             data, or ask us to delete it, at any time. We remove it from our
             production systems and from the search indexes built over it. Our
-            backups are retained for up to seven years, so content you have
-            deleted can still exist in a backup until that backup ages out. If
-            we restore from a backup, we re-apply deletions rather than
-            reviving removed data.
+            scheduled backups are kept for up to 30 days, and deleted content
+            can remain in a backup until that backup expires. If we have to
+            restore from a backup, recently deleted data may reappear, and you
+            can ask us to delete it again.
           </p>
           <p>
             The Slack app itself stores much less: the installation record
