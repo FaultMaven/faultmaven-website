@@ -211,7 +211,7 @@ export default function ProductPage() {
               <div className="flex-1">
                 <CardTitle className="mb-3 text-2xl">Runbooks at three scopes</CardTitle>
                 <p className="mb-6 text-lg text-slate-600 dark:text-slate-400">
-                  Every investigation searches the runbooks you can see, at three scopes:
+                  When a runbook could help, an investigation searches the ones you can see, at three scopes:
                 </p>
                 <ul className="mb-6 space-y-4 text-slate-600 dark:text-slate-400">
                   <li className="flex items-start gap-3">
