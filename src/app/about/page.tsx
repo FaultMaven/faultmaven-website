@@ -75,7 +75,7 @@ export default function AboutPage() {
                 1. Knowledge is the killer feature
               </h3>
               <p className="text-lg text-slate-700 dark:text-slate-300">
-                Generic AI is smart but forgetful. FaultMaven keeps what your team knows as runbooks — the ones you write, and the ones it drafts from cases you resolve — and retrieves them on every investigation. Knowledge turns &quot;pretty good AI&quot; into &quot;indispensable teammate.&quot;
+                Generic AI is smart but forgetful. FaultMaven keeps what your team knows as runbooks — the ones you write, and the ones it drafts from cases you resolve — and looks them up when an investigation needs one. Knowledge turns &quot;pretty good AI&quot; into &quot;indispensable teammate.&quot;
               </p>
             </div>
 

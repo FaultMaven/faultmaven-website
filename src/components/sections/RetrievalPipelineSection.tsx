@@ -34,7 +34,7 @@ const stages = [
     title: 'Recall on two arms, because embeddings blur identifiers',
     body: (
       <>
-        Every investigation searches the knowledge base on two arms: a dense arm (BGE-M3, 1024 dimensions,
+        An investigation searches the knowledge base on two arms: a dense arm (BGE-M3, 1024 dimensions,
         cosine) alongside keyword-constrained recall that requires the query&rsquo;s most distinctive terms to
         appear in the chunk <em>as written</em>, ignoring case. To an embedding,{' '}
         <code>ERR-1042</code> and <code>ERR-1024</code> are near neighbours. To a diagnosis they are

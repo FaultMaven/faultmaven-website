@@ -120,7 +120,7 @@ cd faultmaven
                   How is FaultMaven&apos;s knowledge organized?
                 </h3>
                 <p className="text-slate-700 dark:text-slate-300 mb-3">
-                  As runbooks — reusable procedures — kept at three scopes that differ only in who can see them. An investigation searches every scope you can see:
+                  As runbooks — reusable procedures — kept at three scopes that differ only in who can see them. When a runbook could help, an investigation searches every scope you can see:
                 </p>
                 <ul className="space-y-2 ml-6 mb-3">
                   <li className="flex items-start gap-3">
@@ -163,7 +163,7 @@ cd faultmaven
                   What makes this better than ChatGPT or Claude?
                 </h3>
                 <p className="text-slate-700 dark:text-slate-300">
-                  General-purpose AI has no access to your runbooks or your team&apos;s solutions, and nothing it learns in one conversation carries to the next. FaultMaven retrieves your runbooks on every investigation, and a case you resolve can become the next one. It also stays in context—no switching tabs to paste logs into a separate chat window. The Copilot lives alongside your tools (Grafana, AWS Console, terminal) and correlates multiple data sources automatically.
+                  General-purpose AI has no access to your runbooks or your team&apos;s solutions, and nothing it learns in one conversation carries to the next. FaultMaven looks up your runbooks when one could help an investigation, and a case you resolve can become the next one. It also stays in context—no switching tabs to paste logs into a separate chat window. The Copilot lives alongside your tools (Grafana, AWS Console, terminal) and correlates multiple data sources automatically.
                 </p>
               </div>
             </div>
