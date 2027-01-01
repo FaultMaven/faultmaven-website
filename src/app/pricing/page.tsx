@@ -196,7 +196,7 @@ export default function PricingPage() {
               ]}
             />
             <p>
-              They load on first start, and you extend them with your own — including runbooks generated from resolved cases.
+              They load on first start, an investigation uses them once you turn them on, and you extend them with your own — including runbooks generated from resolved cases.
             </p>
           </Faq>
 

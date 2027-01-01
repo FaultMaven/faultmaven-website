@@ -120,7 +120,7 @@ cd faultmaven
                   How is FaultMaven&apos;s knowledge organized?
                 </h3>
                 <p className="text-slate-700 dark:text-slate-300 mb-3">
-                  As runbooks — reusable procedures — kept at three scopes that differ only in who can see them. When a runbook could help, an investigation searches every scope you can see:
+                  As runbooks — reusable procedures — kept at three scopes that differ only in who can see them. When a runbook could help, an investigation searches your own and your team&apos;s, and the built-in ones once you turn them on:
                 </p>
                 <ul className="space-y-2 ml-6 mb-3">
                   <li className="flex items-start gap-3">

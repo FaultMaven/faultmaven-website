@@ -41,7 +41,7 @@ export default function TieredKnowledgeEngineSection({ tone = 'white' }: { tone?
     <Section tone={tone}>
       <SectionHeader
         title="Knowledge that grows as you resolve cases"
-        lead="FaultMaven's knowledge is runbooks — reusable procedures — kept at three scopes that differ only in who can see them. When one could help, an investigation searches all the runbooks you can see."
+        lead="FaultMaven's knowledge is runbooks — reusable procedures — kept at three scopes that differ only in who can see them. When one could help, an investigation searches your own and your team's, and the built-in ones once you turn them on."
       />
 
       <div className="mx-auto max-w-4xl">
